@@ -1,4 +1,4 @@
-let words = ["spin", "draw", "very", "rose", "cristal", "label"];
+let words = ["spin", "in", "every", "rose", "art", "label"];
 
 for (let word of words) {
     if (word.length > 4) {
